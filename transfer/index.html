@@ -6,7 +6,7 @@
 <title>위드카 안드로이드 이전비 시험</title>
 <link rel="stylesheet" href="./styles.css">
 <h1>이전비 시험 화면</h1>
-<p>합성 자료 입력용입니다. 입력값은 저장되지 않습니다.</p>
+<p>신규차량 수동등록을 눌러 시험하세요. 입력값은 저장되지 않습니다.</p>
 <div id="app"><div id="inventory"></div></div>
 <script type="module">
 import {mountInventory} from './modules/inventory-library.js';
@@ -18,7 +18,7 @@ const q={
 };
 host.addEventListener('submit',event=>{event.preventDefault();event.stopImmediatePropagation();},true);
 await mountInventory(host,{supa:{storage:{from:()=>({})},from:()=>q,rpc:async()=>({data:true})},vehicles:[],view:'inventory-vehicles'});
-host.querySelector('[data-new-vehicle]').open=true;
-host.querySelector('button[type=submit]')?.remove();
+
+
 </script>
 </html>
