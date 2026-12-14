@@ -1,0 +1,407 @@
+:root{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#172236;background:#f3f5f8;line-height:1.45;font-size:15px;--navy:#0d172b;--mint:#10b99c;--line:#e3e8ef;--muted:#6b7687;--paper:#fff}*{box-sizing:border-box}body{margin:0}button,input,textarea,select{font:inherit}button{cursor:pointer}a{color:#086bb1}button:disabled{opacity:.6;cursor:not-allowed}#app{min-height:100vh}.loading,.gate{min-height:100vh;display:flex;justify-content:center;align-items:center;flex-direction:column;gap:13px;padding:22px}.logo-mark{width:61px;height:61px;border-radius:18px;background:#0d172b;color:#58e9cd;display:grid;place-items:center;font-size:38px;font-weight:900}.loading small{color:var(--muted)}.shell{display:grid;grid-template-columns:250px 1fr;min-height:100vh}.sidebar{background:var(--navy);color:#fff;padding:26px 16px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column}.brand{font-size:22px;font-weight:850;letter-spacing:-.5px;padding:8px 14px 27px}.brand em{color:#65dec8;font-style:normal}.brand small{font-size:11px;display:block;font-weight:400;letter-spacing:0;color:#aab7c9;margin-top:4px}.nav-list{display:grid;gap:5px}.nav{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 14px;border:0;background:transparent;color:#bac6d7;border-radius:12px;font-weight:600}.nav.active,.nav:hover{background:#25364f;color:#fff}.nav .sym{font-size:19px;min-width:25px}.sidefoot{margin-top:auto;padding:15px;color:#92a4bb;font-size:12px}.main{min-width:0}.topbar{height:75px;background:white;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 34px;position:sticky;top:0;z-index:10}.topbar h1{margin:0;font-size:22px;letter-spacing:-.6px}.topbar .profile{font-size:13px;color:#64748b}.container{max-width:1160px;margin:auto;padding:30px 34px 110px}.row{display:flex;align-items:center;gap:12px}.between{justify-content:space-between}.wrap{flex-wrap:wrap}.grow{flex:1}.muted{color:var(--muted)}.small{font-size:12px}.space-b{margin-bottom:20px}.space-t{margin-top:20px}.page-intro{margin-bottom:25px}.page-intro h2{font-size:24px;margin:0 0 6px}.page-intro p{margin:0;color:var(--muted)}.card{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:22px;box-shadow:0 3px 12px rgba(13,23,43,.025)}.card h3{margin:0 0 13px;font-size:17px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.metric{font-size:25px;font-weight:800;letter-spacing:-.7px}.metric-caption{font-size:12px;color:var(--muted);margin-bottom:9px}.green{color:#068d72}.orange{color:#af6808}.red{color:#bb3b46}.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.btn{padding:10px 16px;border:0;border-radius:10px;background:#102c48;color:#fff;font-weight:700;min-height:42px;display:inline-flex;justify-content:center;align-items:center;gap:7px}.btn.primary{background:#07a98c}.btn.ghost{background:#e9eef5;color:#24364e}.btn.outline{background:white;border:1px solid #d5dce7;color:#1d3348}.btn.danger{background:#ffe6e6;color:#b63340}.btn.slim{min-height:34px;padding:7px 12px;font-size:12px}.chip{padding:4px 9px;border-radius:100px;background:#ecf7f4;color:#007966;font-size:11px;font-weight:700}.chip.gray{background:#f0f3f7;color:#59677a}.chip.amber{background:#fff3e0;color:#a46100}.chip.dark{background:#e5ebf3;color:#0d172b}.section-title{display:flex;justify-content:space-between;align-items:center;margin:25px 0 12px;gap:10px}.section-title h3{margin:0;font-size:18px}.vehicle-card{display:flex;gap:15px;align-items:center;justify-content:space-between}.vehicle-card .vehicle-img{width:100px;height:75px;border-radius:11px;background:#e6edf2;display:grid;place-items:center;color:#7790a5;font-size:30px;overflow:hidden;flex-shrink:0}.vehicle-card h4{margin:0 0 6px}.vehicle-card p{margin:0;color:var(--muted);font-size:13px}.vehicle-card .price{font-weight:800;font-size:17px;text-align:right}.list{display:grid;gap:10px}.notice-item{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:14px 0}.notice-item:last-child{border-bottom:0}.notice-item h4{margin:0 0 5px;font-size:15px}.notice-item p{margin:0;color:var(--muted);font-size:12px}.form{display:grid;gap:16px}.field{display:grid;gap:7px}.field label{font-weight:700;font-size:13px}.field input,.field select,.field textarea{width:100%;padding:11px 12px;border:1px solid #d8e0e8;border-radius:10px;background:#fff;outline-color:#0cae93;min-height:43px}.field textarea{resize:vertical;min-height:110px}.hint{font-size:12px;color:var(--muted)}.form-inline{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.callout{background:#effaf7;border:1px solid #ccf0e5;color:#176b5b;border-radius:13px;padding:15px}.warning{background:#fffaed;border:1px solid #f5e5b6;border-radius:13px;padding:15px;color:#74550a}.muted-box{background:#f8fafc;border:1px solid #e7ebf0;padding:14px;border-radius:12px}.finance-summary{background:var(--navy);color:white;padding:23px;border-radius:15px}.finance-summary p{margin:0;color:#adc3d6;font-size:13px}.finance-summary strong{display:block;font-size:32px;margin:7px 0}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:12px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}th{color:var(--muted);font-weight:700;font-size:12px}tr:last-child td{border-bottom:none}.text-right{text-align:right}.empty{text-align:center;color:#8190a1;padding:45px 15px}.post{border-bottom:1px solid var(--line);padding:17px 0;cursor:pointer}.post:last-child{border-bottom:none}.post h3{margin:0 0 4px;font-size:16px}.post p{font-size:13px;color:var(--muted);margin:5px 0}.post-detail{white-space:pre-wrap;line-height:1.85;min-height:90px}.file-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px;border:1px solid var(--line);border-radius:9px;margin:7px 0}.file-name{word-break:break-all;font-size:13px}.comment{border-top:1px solid var(--line);padding:11px 0}.comment b{font-size:13px}.comment p{margin:6px 0 0;white-space:pre-wrap;font-size:13px}.auth{width:min(420px,100%);padding:33px;background:#fff;border:1px solid var(--line);border-radius:20px}.auth h1{margin:14px 0 0;font-size:25px}.auth p{color:var(--muted);margin-top:4px}.auth-links{display:flex;justify-content:space-between;margin-top:13px;font-size:13px}.demo-label{font-size:11px;color:#8a5700;background:#fff1d5;border-radius:6px;padding:4px 8px;font-weight:800}.mobilebar{display:none}.toast-inner{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#172539;color:white;border-radius:10px;padding:12px 18px;z-index:100;box-shadow:0 10px 30px #0003;font-size:13px;min-width:200px;text-align:center}hr{border:0;border-top:1px solid var(--line);margin:18px 0}.kicker{font-size:12px;font-weight:700;letter-spacing:.08em;color:#0b9b83}.statline{display:flex;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid var(--line)}.statline:last-child{border:0}.switch-line{display:flex;align-items:center;justify-content:space-between;padding:12px;border:1px solid var(--line);border-radius:10px;margin-bottom:10px}.switch-line select{width:130px}.spinner{width:25px;height:25px;border:3px solid #d9e0e6;border-top-color:#0eaf93;border-radius:50%;animation:spin .6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:1024px){.cards{grid-template-columns:repeat(2,1fr)}.shell{grid-template-columns:205px 1fr}.container{padding:22px 20px 105px}.topbar{padding:0 20px}}@media(max-width:720px){.shell{display:block}.sidebar{display:none}.topbar{height:63px;padding:0 17px}.topbar h1{font-size:18px}.topbar .profile{font-size:11px}.container{padding:17px 14px 110px}.page-intro h2{font-size:21px}.cards{gap:9px}.card{padding:16px}.metric{font-size:22px}.grid-2,.grid-3{grid-template-columns:1fr}.form-inline{grid-template-columns:1fr 1fr}.mobilebar{display:grid;grid-template-columns:repeat(6,1fr);position:fixed;bottom:0;left:0;right:0;background:white;border-top:1px solid #e0e6ec;padding:6px 2px max(7px,env(safe-area-inset-bottom));z-index:20;box-shadow:0 -4px 18px #0001}.mobilebar button{display:grid;place-items:center;gap:2px;border:0;background:transparent;color:#6e7b8b;font-size:11px;padding:5px 0}.mobilebar button span{font-size:20px}.mobilebar button.active{color:#009b7f;font-weight:850}.vehicle-card{flex-wrap:wrap}.vehicle-card .price{margin-left:auto}.auth{padding:24px}.notice-item{align-items:start}.row.mobile-wrap{flex-wrap:wrap}}
+/* v1.1 로컬 시연화면 + 위드카 외부 링크 6개 */
+.hero{background:linear-gradient(90deg,rgba(12,24,41,.95),rgba(12,24,41,.48)),url('assets/office.jpg') center 43%/cover;border-radius:20px;min-height:215px;display:flex;align-items:end;color:#fff;overflow:hidden;padding:24px 26px}
+.hero-overlay h2{font-size:32px;margin:5px 0}.hero-overlay em{font-style:normal;color:#ecc87d}.hero-overlay p{margin:0;color:#e0e7f0;font-size:13px}.hero-eyebrow{font-size:11px;letter-spacing:1.8px;color:#e8d5b0;font-weight:800}
+.demo-alert{padding:12px 15px;margin:14px 0 8px;background:#fff8e8;color:#70521f;border:1px solid #efdfae;border-radius:12px;font-size:12px;line-height:1.65}
+.shortcuts-card{padding:16px 14px}.quick-links{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}.quicklink{display:flex;flex-direction:column;text-decoration:none;align-items:center;justify-content:start;gap:6px;color:#17253d;border-radius:13px;padding:12px 4px;transition:background .2s}.quicklink:hover,.quicklink:focus-visible{background:#f0f5fb;outline:2px solid #dfebf6;outline-offset:0}.quick-icon{height:50px;width:50px;border-radius:15px;display:grid;place-items:center;color:#fff;font-size:20px;font-weight:900;box-shadow:0 3px 10px #101e311b}.quicklink:nth-child(6) .quick-icon{border-radius:13px;font-size:25px}.quick-name{font-size:12px;font-weight:800;text-align:center;word-break:keep-all}.quicklink small{font-size:10px;color:#7a8796;text-align:center}.shortcuts-card>.hint{margin:7px 4px 0;text-align:center}
+.quick-actions{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}.quick-actions button{border:1px solid var(--line);border-radius:12px;background:#fff;padding:16px 6px;font-weight:800;color:#233853}.quick-actions button:hover{background:#eaf9f6}
+.car-entry{display:flex;align-items:center;gap:14px;padding:13px 16px}.car-entry .vehicle-img{width:98px;height:75px;background:#e6eff8;flex:0 0 98px;border-radius:10px;display:grid;place-items:center;overflow:hidden;font-size:27px}.car-entry .vehicle-img img{width:100%;height:100%;object-fit:cover}.car-entry-body{display:grid;gap:6px;flex:1}.car-entry-body small,.car-entry-tail small{font-size:11px;color:#69788b}.car-entry-body .chip{width:max-content}.car-entry-tail{display:grid;gap:4px;text-align:right}.car-entry-tail b{font-size:18px}.car-entry-tail small.green{color:#078c71}.car-entry-tail small.red{color:#be4343}
+.office-card{overflow:hidden;padding:0;margin-top:23px}.office-card img{width:100%;height:190px;object-fit:cover;display:block}.office-card p{padding:10px 15px;margin:0;color:var(--muted);font-size:12px}
+@media(max-width:900px){.quick-links{grid-template-columns:repeat(3,minmax(0,1fr))}.quick-actions{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.hero{min-height:173px;padding:18px}.hero-overlay h2{font-size:26px}.quick-links{gap:4px}.shortcuts-card{padding:11px 6px}.quick-icon{height:50px;width:50px}.quicklink{padding:10px 1px}.quick-name{font-size:11px}.quicklink small{font-size:9px}.car-entry{flex-wrap:wrap}.car-entry-tail{margin-left:auto}.office-card img{height:150px}}
+/* local v2 additions */
+.profile-button{border:1px solid #e0e5ee;background:#f7f9fc;padding:8px 12px;border-radius:9px;font-size:12px;color:#526476;font-weight:700;cursor:pointer}
+.large-car-image{width:100%;height:min(300px,53vw);background:#eaf1f6;border-radius:12px;display:grid;place-items:center;overflow:hidden;font-size:54px;margin-bottom:14px}
+.large-car-image img{width:100%;height:100%;object-fit:cover}
+.file-button{width:100%;background:#fafcff;cursor:pointer;text-align:left}
+.file-button:hover{background:#f0f8fd}
+.attachments{padding:15px 0;margin-top:12px;border-top:1px solid var(--line)}
+.attachments>b{font-size:13px}
+.car-item{position:relative}
+.car-item .btn{margin-left:3px}
+@media(max-width:720px){.profile-button{max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.car-item .btn{margin-left:auto}.cards{grid-template-columns:repeat(2,1fr)} }
+
+@media(max-width:720px){.mobilebar button{font-size:10px}.mobilebar button span{font-size:18px}}
+
+/* v4: vehicle purchase analysis, role directory */
+.staff-item{display:flex;align-items:center;gap:13px;padding:13px 2px;border-bottom:1px solid #e3e7ee}
+.staff-item:last-child{border-bottom:0}
+.staff-avatar{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:#dcebe9;color:#087d70;font-weight:850;flex-shrink:0}
+.staff-meta{display:flex;flex:1;flex-direction:column;gap:3px;min-width:0}
+.staff-meta small{font-size:12px;color:#69788b}
+.analysis-result{background:#f3f8f8;border:1px solid #cde4df;border-radius:14px;padding:18px}
+.analysis-result .metric{font-size:25px}.analysis-result .statline{font-size:13px}
+.analysis-result .earn{color:#00775c}.analysis-result .loss{color:#bf3945}
+@media(max-width:720px){.mobilebar{display:flex;overflow-x:auto;justify-content:space-between;gap:0;scrollbar-width:none}.mobilebar button{flex:0 0 70px;min-width:70px}.mobilebar::-webkit-scrollbar{display:none}.analysis-result .grid-2{grid-template-columns:repeat(2,1fr)}}
+
+/* v5 quick buying / self-reported accident & repair condition */
+.form-section-title{margin:10px 0 -6px;font-size:16px;color:#12233c;border-bottom:1px solid #e7ecf0;padding-bottom:12px}
+.form-subtitle{color:#8794a2;font-size:12px;font-weight:500;margin-left:5px}
+.damage-summary{margin-top:14px;padding:11px 13px;background:#fff;border:1px solid #dfe7ee;border-radius:11px;display:flex;flex-direction:column;gap:6px}
+.damage-summary b{font-size:13px;color:#182d43}.damage-summary span{font-size:12px;color:#71808e;line-height:1.5;word-break:keep-all}
+.risk-warning{padding:12px;background:#fff1ed;border:1px solid #f3cdc0;border-radius:10px;color:#9c4232;font-size:12px;line-height:1.6}
+@media(max-width:720px){.form-inline{grid-template-columns:1fr 1fr;gap:9px}.form-section-title{font-size:15px}.field input,.field select,.field textarea{font-size:16px}}
+
+/* v6 auto accident discount */
+.analysis-result .statline{line-height:1.55}
+.analysis-result .risk-warning{margin:9px 0;font-size:12px}
+
+/* v7 메뉴 순서·빠른메뉴: 7개 기능, 위드카 패밀리 빠른메뉴 제외 */
+@media(min-width:901px){.quick-actions{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:720px){.mobilebar button{flex:0 0 76px;min-width:76px}.mobilebar button:last-child{font-size:9px}}
+
+/* 8차: 위드카 실제 금색 간판 사진으로 상단 및 모바일 브랜딩 */
+.brand{padding:4px 10px 18px;letter-spacing:normal;font-size:initial}
+.brand-photo{display:block;width:100%;max-width:206px;height:auto;aspect-ratio:400/266;object-fit:contain;border:1px solid rgba(230,207,153,.5);border-radius:10px;background:#f1ece3;box-shadow:0 4px 14px #0004}
+.brand small{line-height:1.5;color:#c3cad4;text-align:center;margin-top:8px;font-size:10.5px}
+.topbar-heading{display:flex;align-items:center;gap:12px;min-width:0}
+.topbar-heading h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar-photo{display:none;width:83px;height:55px;object-fit:contain;border-radius:6px;border:1px solid #e5dfd0;flex:none}
+@media(max-width:720px){
+  .topbar{height:72px;padding:0 12px;gap:10px}
+  .topbar-photo{display:block;width:86px;height:57px}
+  .topbar-heading{gap:10px;flex:1}
+  .topbar-heading h1{font-size:17px}
+  .profile-button{max-width:92px;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}
+@media(max-width:365px){.topbar-photo{width:70px;height:47px}.topbar-heading h1{font-size:15px}}
+
+/* 9차: 위드카TV는 공식 유튜브 채널 외부 바로가기 */
+.quicklink[href*="youtube.com"] .quick-icon{border-radius:14px;font-size:23px;padding-left:2px}
+
+/* 12차: 빠른 메뉴에 외부 할부계산기 버튼 추가 (자유게시판 바로 다음) */
+.quick-actions .quick-external{display:flex;justify-content:center;align-items:center;min-height:50px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:16px 6px;font-weight:800;color:#233853;text-decoration:none;text-align:center;font-size:inherit;line-height:normal;}
+.quick-actions .quick-external:hover,.quick-actions .quick-external:focus-visible{background:#eaf9f6;outline:2px solid #9dd5cc;outline-offset:2px;}
+
+/* External listing price comparisons; no dealer cost or supplier key exposed */
+.market-panel {border:1px solid #d6e1ef; background:#f8fafc; margin:18px 0;}
+.market-list {display:flex; flex-direction:column; gap:7px; max-height:430px; overflow:auto; margin-top:12px;}
+.market-entry {display:flex; align-items:center; gap:11px; padding:12px; background:#fff; border:1px solid #e2e8f0; border-radius:10px; cursor:pointer;}
+.market-entry input{width:19px; height:19px; flex-shrink:0; accent-color:#145e90;}
+.market-entry span{min-width:0; flex:1;} .market-entry span b{display:block; font-size:13px; line-height:1.4; overflow-wrap:anywhere;}
+.market-entry small{display:block; color:#64748b; margin-top:4px;} .market-entry strong{white-space:nowrap;font-size:14px;}
+@media(max-width:480px){.market-entry{gap:6px; padding:9px 8px;}.market-entry span b{font-size:12px;}.market-entry strong{font-size:12px;}}
+
+/* File selection UX and persistent upload error */
+.file-selection{margin:0;padding:8px 10px;border:1px dashed #cad5e3;border-radius:8px;word-break:break-all;background:#f7fafc;}
+.file-selection.file-ready{border-color:#0ba788;background:#e9f9f3;color:#086a59;font-weight:700;}
+.form-error{background:#fff0f0;border:1px solid #e99ba2;color:#99263e;border-radius:10px;padding:12px;white-space:pre-wrap;word-break:break-word;}
+
+/* v6: private post images render inline; tap image for original */
+.post-attachment-photo{margin:13px 0 18px;max-width:100%;border:1px solid #dce5ec;border-radius:14px;overflow:hidden;background:#f8fafc;}
+.post-photo-zoom{display:block;width:100%;padding:0;border:0;background:#f8fafc;cursor:zoom-in;}
+.post-photo-slot{display:flex;align-items:center;justify-content:center;min-height:140px;color:#66788d;font-size:13px;text-align:center;overflow:hidden;}
+.post-inline-image{display:block;width:auto;max-width:100%;height:auto;max-height:78vh;margin:auto;object-fit:contain;}
+.post-attachment-photo figcaption{padding:10px 13px;font-size:13px;overflow-wrap:anywhere;color:#233853;background:white;}
+.post-attachment-photo figcaption span{display:block;margin-top:3px;color:#6c7d8d;font-size:11px;}
+@media(max-width:720px){.post-attachment-photo{margin:10px 0 15px}.post-inline-image{max-height:none;width:100%;height:auto;}}
+
+/* v7: actionable overview / shared contact directories / internal ad drafts */
+.metric-link{color:inherit;text-align:left;cursor:pointer;width:100%;font:inherit;border:1px solid var(--line);transition:box-shadow .18s,border-color .18s;}
+.metric-link:hover,.metric-link:focus-visible{border-color:#0aa58e;box-shadow:0 0 0 3px rgba(10,165,142,.12);outline:none;}
+.metric-link .metric-caption{font-weight:700;color:#276c70;}
+.ad-draft-panel{border:1px solid #cdebe2;background:#f7fffc;border-radius:15px;padding:18px;margin:20px 0;}
+.ad-draft-panel h3{margin:0 0 8px;}
+.ad-draft-panel .ad-text{width:100%;box-sizing:border-box;border:1px solid #d6e4e3;border-radius:12px;background:white;color:#24364a;padding:13px;resize:vertical;line-height:1.65;white-space:pre-wrap;font-size:14px;}
+.ad-draft-panel .field>label{display:flex;align-items:center;gap:8px;}
+.ad-draft-panel input[type=checkbox]{width:18px;height:18px;min-height:18px;accent-color:#07a98c;}
+.contact-item{display:flex;align-items:center;gap:14px;justify-content:space-between;padding:14px 2px;border-bottom:1px solid var(--line);flex-wrap:wrap;}
+.contact-item:last-child{border-bottom:0;}
+.contact-info{display:flex;flex:1;min-width:165px;flex-direction:column;gap:5px;overflow-wrap:anywhere;}
+.contact-info b{font-size:16px;}.contact-info span,.contact-info small{font-size:12px;color:#64748b;white-space:pre-wrap;}
+.contact-ops{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.contact-ops .btn{white-space:nowrap;text-decoration:none;}
+@media(max-width:720px){.metric-link{padding:16px}.ad-draft-panel{padding:13px}.contact-ops{width:100%;}.contact-ops .btn{flex:1;}}
+
+/* WITHCAR v8 photo gallery (private signed URLs) */
+.car-photo-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:12px 0 8px}
+.gallery-item{position:relative;aspect-ratio:4/3;background:#eaf1f6;border:1px solid #dbe3ed;border-radius:11px;overflow:hidden;display:grid;place-items:center;color:#55718d}
+.gallery-item img{width:100%;height:100%;object-fit:cover}.gallery-item.empty-car{grid-column:1/-1;min-height:130px}
+@media(max-width:650px){.car-photo-gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}}
+
+/* 11차: 매입분석 차량구분 4종 / 세부 차량정보 */
+.buy-category-group{border:0;padding:0;margin:0 0 15px;min-width:0;}
+.buy-category-group legend{font-size:14px;font-weight:750;color:#1c2f45;margin-bottom:10px;}
+.buy-category-choices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;}
+.buy-category-choice{position:relative;display:block;cursor:pointer;min-width:0;}
+.buy-category-choice input{position:absolute;opacity:0;width:1px;height:1px;}
+.buy-category-choice span{display:flex;align-items:center;justify-content:center;min-height:46px;padding:8px 5px;border:1px solid #d5e0e5;border-radius:11px;background:#f8fafc;text-align:center;font-size:13px;font-weight:750;color:#405365;line-height:1.3;word-break:keep-all;}
+.buy-category-choice input:checked+span{color:#05745f;background:#e5f9f3;border-color:#0da58b;box-shadow:0 0 0 1px #0da58b inset;}
+.buy-category-choice input:focus-visible+span{outline:3px solid #76a4ee;outline-offset:2px;}
+.buy-category-group>.hint{margin:9px 0 0;font-size:12px;}
+.ai-vehicle-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0;}
+.ai-vehicle-details>div{background:#f6fafc;border:1px solid #e1e8ed;border-radius:9px;padding:9px;min-width:0;overflow-wrap:anywhere;}
+.ai-vehicle-details b{display:block;font-size:11px;color:#617487;margin-bottom:5px;}
+.ai-vehicle-details span{font-size:13px;color:#233647;}
+@media(max-width:540px){.buy-category-choices{grid-template-columns:repeat(2,minmax(0,1fr));}.ai-vehicle-details{grid-template-columns:1fr 1fr;}}
+
+/* v12: automatic search criteria, no redundant search keyword field */
+.market-criteria{border:1px solid #badbd2;background:#edfaf5;color:#1a5046;border-radius:11px;padding:13px 14px;font-size:13px;line-height:1.6;margin:12px 0}
+.market-criteria b{display:block;margin-bottom:4px;font-size:13px}.market-criteria div{font-weight:700;color:#163e39;overflow-wrap:anywhere}.market-criteria small{display:block;color:#607b73;margin-top:5px}
+
+/* 13차: 엔카처럼 단계별로 고르는 위드카 자체 카탈로그(공식 엔카 DB 연동 아님) */
+.buy-picker-stack{display:grid;gap:10px;margin:14px 0 6px}
+.buy-picker-stack .form-inline{gap:12px}
+.buy-picker-stack select{background:#fff;border:1px solid #c8dce4;font-weight:650;color:#243c51;min-height:50px;cursor:pointer}
+.buy-picker-stack select:disabled{color:#8494a3;background:#f1f4f7;cursor:not-allowed}
+.buy-picker-stack select:focus-visible{outline:3px solid #3ba990;outline-offset:1px}
+.buy-picker-stack select option{font-weight:500}
+.buy-picker-manual:not([hidden]){display:block;margin-top:8px;border:2px solid #94d4c3;background:#fafffd}
+.buy-picker-summary{margin:8px 0 16px;padding:12px 14px;border:1px solid #9ccfbb;background:#ecfaf4;border-radius:11px;color:#166450;font-size:13px;font-weight:650;line-height:1.6;overflow-wrap:anywhere}
+@media(max-width:680px){.buy-picker-stack .form-inline{display:grid;grid-template-columns:1fr;gap:7px}.buy-picker-stack select{font-size:15px}}
+
+/* WithCar 17 catalog editor */
+.catalog-record{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid #e4e9ec;padding:12px 0;flex-wrap:wrap}
+.catalog-record:first-child{border-top:none}
+.catalog-record .cloud-btnrow{flex-shrink:0}
+#catalog-form .field input,#catalog-form .field select,#catalog-form .field textarea{width:100%}
+@media(max-width:600px){.catalog-record{align-items:flex-start}.catalog-record .cloud-btnrow{width:100%}}
+
+/* 18차: 엔카 차량번호 조회 */
+.encar-lookup-card{max-width:920px}.encar-lookup-card h3{margin-top:0}
+.encar-lookup-card #encar-plate{font-size:20px;font-weight:750;letter-spacing:.5px;max-width:540px}
+.encar-match{padding:12px 14px;border:1px solid #dae3e8;background:#f9fcfd;border-radius:12px;margin:10px 0 15px}
+.encar-match .btn{display:inline-flex;text-decoration:none;margin-top:8px}.encar-found{color:#087a64;font-weight:800}
+.encar-managed{margin-top:18px}.encar-managed-item{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #e9edf1;flex-wrap:wrap}
+.encar-managed-item a{color:#077d72;font-weight:700}.encar-managed-item .btn{margin-left:auto}
+@media(max-width:720px){.encar-lookup-card #encar-plate{font-size:18px}.encar-match .btn{max-width:100%;font-size:13px}}
+
+/* 19차: 연식 우선 선택 */
+.vehicle-year-first{margin:16px 0 18px;padding:13px 15px;border:1px solid #b8dcd1;border-radius:12px;background:#f3fbf8;}
+.vehicle-year-first label{font-weight:800;color:#155e4d;}
+.vehicle-year-first input{background:#fff;}
+.vehicle-year-first .hint{margin:7px 0 0;}
+
+/* 20차: 엔카형 연식/주행거리 구간 검색 */
+.market-range-panel{border:1px solid #cddded;border-radius:14px;background:#fff;padding:17px;margin:15px 0;display:grid;gap:15px}
+.market-range-title{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.market-range-title b{font-size:15px;color:#182c42}
+.market-range-block{display:grid;gap:9px}
+.market-range-block>b{font-size:13px}
+.market-range-dual{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:end;gap:8px}
+.market-range-point{display:grid;gap:6px;min-width:0}
+.market-range-point label{font-size:12px;font-weight:700;color:#65768b}
+.market-range-point select{min-height:42px;width:100%;padding:8px 9px;border:1px solid #d5dee8;border-radius:9px;background:#fff;color:#1d2f43;font-size:14px}
+.market-range-selects{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:5px;min-width:0}
+.market-range-tilde{font-size:19px;font-weight:800;color:#8194a6;padding-bottom:9px}
+.market-range-disclaimer{margin:0;line-height:1.55;font-size:12px}
+@media(max-width:580px){.market-range-panel{padding:12px;gap:13px}.market-range-dual{gap:5px}.market-range-point select{font-size:13px;padding:9px 4px}.market-range-selects{gap:3px}.market-range-tilde{font-size:15px;padding-bottom:11px}}
+
+.analysis-compare{overflow-x:auto;margin-top:16px}.analysis-compare table{width:100%;border-collapse:collapse;white-space:nowrap}.analysis-compare td,.analysis-compare th{padding:12px;text-align:left;border-bottom:1px solid #dce4ed}#analysis-history input[type=checkbox]{width:auto;display:inline-block;margin-right:8px}@media(max-width:720px){input,select,textarea{font-size:16px!important}.cloud-btnrow .btn{min-height:44px}}
+
+/* 23차: KB차차차와 엔카 광고가격 분리 비교. 기존 22차 UI 유지. */
+.kb-compare-box{margin:18px 0 0;padding:16px;border:1px solid #c9dee9;background:#f8fcff;border-radius:14px}
+.kb-compare-box h3{margin:0 0 8px}
+.kb-manual-box{border:1px dashed #b8c7d7;background:white;border-radius:12px;padding:14px;margin:14px 0}
+.kb-manual-box .field{margin:8px 0}
+.market-cross-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+.market-cross-stat{padding:13px;background:#edf5fa;border:1px solid #d2e2ec;border-radius:12px;display:grid;gap:5px}
+.market-cross-stat b{font-size:21px;color:#18476f}
+.market-cross-stat small{color:#627c90}
+@media(max-width:620px){.market-cross-grid{grid-template-columns:1fr}.kb-compare-box{padding:12px}}
+
+/* 24차: 실매물 출처·등급·옵션·사고·특이사항 확인 패널 */
+.market-listing{border:1px solid #dce6ed;border-radius:12px;margin:9px 0;background:#fff;overflow:hidden}
+.market-listing>.market-entry{border:0;margin:0;border-radius:0}
+.market-review{border-top:1px solid #e3edf4;padding:10px 14px;background:#fbfdff;font-size:14px}
+.market-review summary{cursor:pointer;font-weight:700;color:#225c77;padding:5px 0}
+.market-review-meta{padding:10px 0;color:#365267;overflow-wrap:anywhere}
+.market-review-meta a{color:#135dba;text-decoration:underline}
+.market-review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.market-review-grid label{display:block;font-size:13px;font-weight:650;color:#46566a}
+.market-review-grid input,.market-review-grid select,.market-review-grid textarea{width:100%;margin-top:5px;padding:10px;border:1px solid #c8d4e3;border-radius:8px;background:white;color:#20384e;min-width:0}
+.market-review-wide{grid-column:1/-1}
+@media(max-width:640px){.market-review-grid{grid-template-columns:1fr}.market-review{padding:10px}.market-review-wide{grid-column:auto}}
+
+/* WITHCAR 25: AI evidence review and pre-purchase quality gate. */
+.audit-section{padding:15px;border:1px solid #d5e3ee;background:#f8fafc;border-radius:14px;margin:22px 0;}
+.audit-section h3{margin:14px 0 7px;font-size:15px;color:#1c3950;}
+.audit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:15px;}
+.audit-grid label{display:grid;gap:5px;font-size:12px;font-weight:700;}
+.audit-grid select{font-size:14px;max-width:100%;padding:9px;border:1px solid #d1dce7;border-radius:8px;background:#fff;}
+.audit-checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 18px;}
+.audit-checks label{display:flex;align-items:flex-start;gap:9px;border:1px solid #d7e2ee;padding:10px;border-radius:9px;background:#fff;line-height:1.45;font-size:12px;cursor:pointer;}
+.audit-checks input{width:18px;height:18px;flex:0 0 18px;accent-color:#168267;}
+.audit-result{padding:12px;border-radius:10px;margin:16px 0;border:1px solid #ead5b0;background:#fff9ee;font-size:12px;line-height:1.6;}
+.audit-result strong{font-size:14px;}.audit-result p{margin:6px 0;}.audit-result.is-ready{background:#eefaf3;border-color:#b2dfc3;}
+.audit-result summary{cursor:pointer;font-weight:700;}.audit-result ul{padding-left:21px;margin:6px 0;}
+@media(max-width:660px){.audit-grid,.audit-checks{grid-template-columns:1fr;}}
+
+/* WITHCAR 26: keep commercial evidence readable on mobile */
+.audit-result details summary{cursor:pointer;font-weight:700}.market-review select[data-review-field="verification"]{font-weight:700}.audit-result li{line-height:1.5;margin:3px 0}
+
+/* 29차: 화면 상 매물 목록 빈 줄 문제 수정.
+   flex column + max-height:430px에서 flex 아이템이 자동 축소되어
+   overflow:hidden된 항목 내부의 차량명·가격·체크박스가 사라지는 현상 방지. */
+.market-list > .market-listing {flex:0 0 auto;min-height:0;}
+.market-list > .market-listing > .market-entry {display:flex;min-height:58px;}
+
+/* 30차: 보수적 세부등급 자동선별 & 검색범위 안내 */
+.market-grade-panel{padding:14px 16px;background:#effaf6;border:1px solid #a9ddca;border-radius:12px;color:#1f5148;line-height:1.65;margin:13px 0;font-size:13px;}
+.market-grade-panel b{font-size:15px;color:#0d6456;}.market-grade-panel p{margin:6px 0 0;}
+.market-listing-reference{opacity:.82;border-color:#e3e6ed;background:#fafafa;}
+.market-listing-reference .market-entry input:disabled{cursor:not-allowed;opacity:.6;}
+.market-listing-match{border-color:#8bcdb7;}
+.grade-match-ok,.grade-match-no{display:block;font-size:12px;font-weight:750;margin-top:6px;}
+.grade-match-ok{color:#087f66}.grade-match-no{color:#80563b}
+.market-search-history{margin:12px 0;padding:10px 13px;background:#f2f6fa;border:1px solid #d8e3eb;border-radius:10px;font-size:12px;}
+.market-search-history summary{cursor:pointer;font-weight:700}.market-search-history ol{padding-left:20px;line-height:1.7;margin:8px 0 0;}
+@media(max-width:620px){.market-grade-panel{padding:12px}.market-listing .market-entry{min-height:76px;}}
+
+/* WITHCAR 31: quality-verified same-year comparables. */
+.market-section-head{font-size:15px;margin:18px 0 9px;color:#184b60;line-height:1.5}
+.market-listing-primary{border-color:#69b99f}
+.market-listing-secondary{border-color:#dac8aa;background:#fffcf6}
+.market-listing-excluded{opacity:.72;border-color:#e4e8ee}
+.market-correction{padding:12px;border:1px solid #dfcaaa;border-radius:10px;background:#fffbf4;display:grid;gap:9px;margin:8px 0}
+.market-correction b{color:#775020}.market-correction p{margin:0;font-size:12px;color:#775020;line-height:1.6}
+.market-correction label{display:grid;gap:4px;font-size:12px;font-weight:700;color:#5f5b53}
+.market-correction input[type=number],.market-correction textarea{box-sizing:border-box;width:100%;padding:10px;background:#fff;border:1px solid #dbcbb4;border-radius:7px;min-width:0}
+.market-correction .market-outlier-check{display:flex;align-items:center;line-height:1.5}
+.market-outlier-check input{width:20px;height:20px;flex:0 0 20px}
+.market-nonmatch summary{font-weight:700;cursor:pointer;margin:14px 0;color:#586a78}
+.market-list{max-height:500px;overflow:auto;overscroll-behavior:contain}
+@media(max-width:620px){.market-list{max-height:600px}.market-section-head{font-size:14px}}
+
+/* WITHCAR AI 32: locked until actual verification / clear mobile status */
+.market-check-status{display:block!important;margin:5px 0;color:#994a21;font-size:12px;line-height:1.5;font-weight:700;overflow-wrap:anywhere}
+.market-entry input:disabled{opacity:.5;cursor:not-allowed}
+.market-entry:has(input:disabled){background:#fafafb}
+.market-listing:has(input:not(:disabled)) .market-check-status{color:#087f69}
+.market-review-meta{overflow-wrap:anywhere}
+@media(max-width:640px){.market-entry{align-items:center}.market-entry>span{min-width:0}.market-entry strong{white-space:nowrap}}
+
+/* WITHCAR 34: evidence fields are separate from editable verified assessments. */
+.market-evidence-box{padding:10px 0;border-bottom:1px solid #dce7ee;margin:4px 0 14px}
+.market-evidence-box .market-detail-result{margin-top:8px;min-height:1.2em;font-size:13px;line-height:1.6}
+.market-evidence-note{border:1px solid #cbdce7;background:#f3f8fb;border-radius:10px;padding:12px;overflow-wrap:anywhere}
+.market-evidence-note>p{margin:6px 0}
+.market-evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.market-evidence-grid>div{border-radius:8px;background:white;padding:8px;min-width:0;overflow-wrap:anywhere}
+.market-evidence-grid dt{font-size:12px;color:#677687}.market-evidence-grid dd{font-size:13px;font-weight:650;margin:3px 0;color:#263d50}
+@media(max-width:620px){.market-evidence-grid{grid-template-columns:1fr}}
+
+/* 36차 AI 분석 한도 관리 */
+.ai-limit-input{width:100px;max-width:35%;border:1px solid #ced7e1;border-radius:8px;padding:8px 10px;font-size:15px}#ai-usage-panel .cloud-person{overflow-wrap:anywhere}#ai-usage-panel .cloud-metrics{margin:12px 0 16px}#ai-usage-panel .cloud-person p{margin:7px 0}
+.accident-review { margin-block: 1.5rem; }
+.accident-review h4 { margin-top: 1.25rem; }
+.accident-diagram-scroll { overflow-x: auto; margin-block: .75rem; }
+.accident-diagram-scroll:focus-visible { outline: 2px solid #1872b8; outline-offset: 2px; }
+.accident-review, .accident-review details, .accident-review .audit-grid > * { min-width: 0; }
+.accident-diagram { position: relative; min-width: 840px; }
+.accident-diagram img { display: block; width: 100%; height: auto; }
+.accident-diagram button {
+  position: absolute; transform: translate(-50%, -50%); min-width: 44px; min-height: 44px;
+  border: 2px solid white; border-radius: 999px; background: #173352; color: white;
+  font-weight: 700; cursor: pointer;
+}
+.accident-diagram button[aria-pressed="true"] { background: #116346; }
+.accident-diagram button.is-suggested { background: #89520b; }
+.accident-diagram button:focus-visible { outline: 3px solid #1872b8; }
+.accident-review output { display: block; margin-top: 1rem; font-weight: 700; }
+.vehicle-condition details, .accident-review details { margin-block: .65rem; }
+.vehicle-condition summary, .accident-review summary { cursor: pointer; padding-block: .65rem; font-weight: 650; }
+.coating-reading { display: inline-block; padding: .15rem .45rem; background: #e7e9ed; color: #293445; border-radius: .3rem; }
+.coating-reading.is-measured { background: #d5ebff; color: #12385b; }
+.accident-diagram button.has-reading { box-shadow: 0 0 0 3px #65b7ff; }
+#diagram-result { padding-block: .5rem; line-height: 1.8; font-weight: 700; }
+.buy-section-nav { display: flex; flex-wrap: wrap; gap: .35rem .65rem; }
+.buy-section-nav a { display: inline-flex; align-items: center; min-height: 44px; }
+#buy-form [id^="buy-"][id$="-section"] { scroll-margin-top: 5rem; }
+/* Keep long purchase-analysis forms navigable on a phone without forcing the
+   user to scroll back to the very top to switch from diagram to market/cost. */
+@media(max-width:720px){
+  .buy-section-nav {
+    position:sticky; top:72px; z-index:9; flex-wrap:nowrap; overflow-x:auto;
+    overscroll-behavior-x:contain; scrollbar-width:none; margin:-3px -2px 8px;
+    padding:7px 3px; background:rgba(255,255,255,.97); border-block:1px solid #dce5ec;
+    box-shadow:0 4px 9px rgba(18,39,62,.08);
+  }
+  .buy-section-nav::-webkit-scrollbar { display:none; }
+  .buy-section-nav a { flex:0 0 auto; white-space:nowrap; padding-inline:9px; border-radius:9px; font-size:13px; }
+  .buy-section-nav a:focus-visible { outline:3px solid #1872b8; outline-offset:-2px; }
+  #buy-form [id^="buy-"][id$="-section"] { scroll-margin-top:8.5rem; }
+}
+
+/* Private inventory documents and weekly boards */
+.nav-list a.nav { text-decoration: none; }
+.mobilebar a { display: grid; place-items: center; align-content: center; flex: 0 0 auto; padding: 0 .75rem; color: inherit; font-size: .75rem; text-decoration: none; }
+.inventory-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.inventory-card h3, .inventory-card h4 { margin-block: 1rem .5rem; }
+.inventory-card details { margin-block: .65rem; }
+.inventory-card summary { cursor: pointer; padding-block: .5rem; font-weight: 600; }
+.inventory-card .form { margin-block: .5rem; }
+.inventory-card .btn, .inventory-preview .btn { min-height: 44px; white-space: normal; }
+.inventory-card [type=file] { max-width: 100%; }
+.inventory-card .inventory-record { display: grid; gap: .5rem; border-bottom: 1px solid #a0a0a066; padding-block: .75rem; overflow-wrap: anywhere; }
+.inventory-card .inventory-record[hidden] { display: none; }
+.inventory-vehicle-info { width: 100%; max-width: 44rem; table-layout: fixed; border-collapse: collapse; margin-block: .75rem; }
+.inventory-vehicle-info caption { text-align: start; font-weight: 700; padding-block: .4rem; }
+.inventory-vehicle-info th, .inventory-vehicle-info td { border: 1px solid #a0a0a066; padding: .45rem .65rem; text-align: start; overflow-wrap: anywhere; }
+.inventory-vehicle-info th { width: 40%; background: #a0a0a016; }
+.inventory-vehicle-info input, .inventory-vehicle-info select { width: 100%; min-width: 0; min-height: 44px; padding: .35rem .5rem; font-size: 16px; border: 1px solid var(--line); border-radius: 6px; }
+.inventory-vehicle-info output { font-weight: 700; }
+.inventory-vehicle-info small { display: block; margin-top: .25rem; }
+.inventory-card [role=status]:empty { display: none; }
+.inventory-preview { width: min(94vw, 950px); max-height: 90dvh; border: 1px solid #888; border-radius: 12px; padding: 1rem; background: Canvas; color: CanvasText; }
+.inventory-preview::backdrop { background: #0009; }
+.inventory-preview [data-preview] { overflow: auto; margin-top: .75rem; max-height: 62dvh; }
+.inventory-preview [data-preview] img { display: block; width: 100%; max-width: none; height: auto; }
+.inventory-preview [data-preview] iframe { width: 100%; height: 60dvh; border: 0; }
+.inventory-preview pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.vehicle-master { border: 1px solid #dbe4ea; border-radius: 12px; padding: .8rem; margin-block: .65rem; }
+.vehicle-master summary { cursor: pointer; font-weight: 700; }
+.vehicle-master-controls { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,12rem),1fr)); gap: .6rem; margin-block: .7rem; }
+.vehicle-master-controls label { min-width: 0; }
+.vehicle-master-controls :is(input,select) { width: 100%; min-width: 0; }
+.vehicle-master-query { grid-column: 1 / -1; }
+.vehicle-master-results { display: flex; flex-wrap: wrap; gap: .35rem; list-style: none; padding: 0; }
+.vehicle-master-history { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; margin-block: .35rem; }
+.vehicle-master-results button[aria-pressed="true"] { outline: 2px solid currentColor; outline-offset: 1px; }
+
+.ad-video-studio{width:min(880px,94vw);max-height:90vh;overflow:auto;border:1px solid #bac7d4;border-radius:18px;padding:24px;color:#142638}.ad-video-studio::backdrop{background:#07101dcc}.ad-video-studio video{width:100%;max-height:55vh;background:#0c1724}.ad-video-studio progress{display:block;width:100%;margin:16px 0}.ad-video-studio fieldset{margin:16px 0;border:1px solid #ccd6df;border-radius:10px}.ad-photo-choice{display:inline-block;margin:8px}.ad-review{display:block;margin:9px}.ad-video-studio pre{white-space:pre-wrap;overflow-wrap:anywhere}.ad-video-studio [hidden]{display:none!important}@media(max-width:600px){.ad-video-studio{padding:14px}.ad-video-studio .form-inline{display:grid;gap:12px}}
+
+/* Merged production 34d9e396 business shortcuts; retain modern inventory/PDF/video rules. */
+.shortcuts-card{padding:16px 14px}.quick-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.quicklink{display:flex;flex-direction:column;text-decoration:none;align-items:center;justify-content:start;gap:6px;color:#17253d;border-radius:13px;padding:12px 4px;transition:background .2s}.quicklink:hover,.quicklink:focus-visible{background:#f0f5fb;outline:2px solid #dfebf6;outline-offset:0}.quick-icon{height:50px;width:50px;border-radius:15px;display:grid;place-items:center;color:#fff;font-size:20px;font-weight:900;box-shadow:0 3px 10px #101e311b}.quicklink:nth-child(7) .quick-icon{border-radius:13px;font-size:25px}.quick-name{font-size:12px;font-weight:800;text-align:center;word-break:keep-all}.quicklink small{font-size:10px;color:#7a8796;text-align:center}.shortcuts-card>.hint{margin:7px 4px 0;text-align:center}
+/* 2026-11-21: quick-link tiles for KB ChaChaCha and WITHCAR365 */
+.quicklink{min-height:101px}.quick-icon{white-space:nowrap}.quick-name{overflow-wrap:anywhere}
+
+@media(max-width:620px){.quick-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* WITHCAR AI home and primary navigation */
+.home-service-note summary { cursor: pointer; font-weight: 700; }
+.home-service-note p { margin: .6rem 0 0; }
+.quick-actions button, .quick-actions .quick-external { min-height: 48px; color: var(--navy); }
+.quick-actions button:hover, .quick-actions .quick-external:hover { background: #f8f2e5; border-color: #c6a970; }
+.quick-actions :is(button, a):focus-visible, .mobilebar :is(button, a, summary):focus-visible, .home-service-note summary:focus-visible { outline: 2px solid #8b641e; outline-offset: -2px; }
+@media (max-width: 720px) {
+  .mobilebar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); overflow: visible; background: #fff; }
+  .mobilebar > button, .mobile-more > summary { min-width: 0; min-height: 44px; display: grid; align-content: center; justify-items: center; gap: 2px; padding: 3px 1px; color: #344259; font-size: .72rem; line-height: 1.2; text-align: center; }
+  .mobilebar > button span, .mobile-more > summary span { font-size: 1.15rem; }
+  .mobilebar > button.active, .mobile-more[open] > summary { color: #664712; background: #f8f2e5; border-radius: 8px; }
+  .mobile-more > summary { list-style: none; cursor: pointer; }
+  .mobile-more > summary::-webkit-details-marker { display: none; }
+  .mobile-more-links { position: absolute; left: .5rem; right: .5rem; bottom: 100%; max-height: 65vh; max-height: 65dvh; overflow-y: auto; overscroll-behavior: contain; padding: .5rem; border: 1px solid var(--line); border-radius: 12px 12px 0 0; background: #fff; box-shadow: 0 -4px 16px #0d172b22; }
+  .mobile-more-links .nav { width: 100%; min-width: 0; min-height: 44px; display: flex; align-items: center; gap: .65rem; padding: .5rem .7rem; color: var(--navy); font-size: .9rem; text-align: left; }
+  .mobile-more-links .nav.active { background: #f8f2e5; color: #664712; }
+  .quick-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.purchase-screen #purchase-expert > summary,
+.purchase-screen #purchase-missing > summary { padding: 12px 0; cursor: pointer; }
+.purchase-screen:not(:has(#purchase-expert[open])) .purchase-expert-link { display: none; }
+.purchase-screen:has(#purchase-expert[open]) .purchase-quick { display: none; }
+.purchase-quick-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.purchase-quick-metrics div { border: 1px solid #dce6e4; border-radius: 10px; padding: 10px; }
+.purchase-quick-metrics dd { font-weight: 700; margin: 4px 0 0; overflow-wrap: anywhere; }
+#purchase-quick-fields-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 10px; }
+.purchase-screen input:not([type=checkbox]):not([type=radio]), .purchase-screen select { max-width: 100%; }
+.purchase-quick input, .purchase-quick select, .purchase-quick .btn { min-height: 44px; }
+#purchase-planned-price { display: block; width: 100%; }
+.purchase-camera { display: none; }
+@media (pointer: coarse) { .purchase-camera { display: block; } }
+
+#purchase-market-manual > summary { padding: 12px 0; cursor: pointer; }
+.purchase-comparable { min-width: 0; display: grid; gap: 8px; }
+.purchase-comparable input { width: 100%; }

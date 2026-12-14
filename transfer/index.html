@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>위드카 안드로이드 이전비 시험</title>
+<link rel="stylesheet" href="./styles.css">
+<h1>이전비 시험 화면</h1>
+<p>합성 자료 입력용입니다. 입력값은 저장되지 않습니다.</p>
+<div id="app"><div id="inventory"></div></div>
+<script type="module">
+import {mountInventory} from './modules/inventory-library.js';
+const host = document.querySelector('#inventory');
+const q={
+  select(){return this}, order(){return this}, range(){return this}, limit(){return this},
+  is(){return this}, not(){return this}, eq(){return this}, in(){return this},
+  then(resolve){resolve({data:[],count:0})}
+};
+host.addEventListener('submit',event=>{event.preventDefault();event.stopImmediatePropagation();},true);
+await mountInventory(host,{supa:{storage:{from:()=>({})},from:()=>q,rpc:async()=>({data:true})},vehicles:[],view:'inventory-vehicles'});
+host.querySelector('[data-new-vehicle]').open=true;
+host.querySelector('button[type=submit]')?.remove();
+</script>
+</html>
